@@ -1,0 +1,452 @@
+{
+  "general": {
+    "profilePhoto": "/content/media/profilePhoto.jpg",
+    "username": "devangsaklani",
+    "displayName": "Devang Saklani",
+    "profession": "Web developer",
+    "location": "India",
+    "pronouns": "he/him",
+    "byline": "Web developer in India, he/him",
+    "website": "https://saklani.dev/",
+    "websiteURL": "https://saklani.dev/",
+    "about": "Web developer • DevOps • Occasional UI/UX • Creating Interfaces, Websites, and Products • Looking for new opportunities as a Web Developer.",
+    "status": {
+      "text": "Learning new things, creating more bugs.",
+      "emoji": "✌🏽",
+      "timestamp": "2023-06-27T03:55:36.486Z"
+    },
+    "sectionOrder": [
+      "Work Experience",
+      "Projects",
+      "Side Projects",
+      "Exhibitions",
+      "Speaking",
+      "Writing",
+      "Awards",
+      "Features",
+      "Volunteering",
+      "Education",
+      "Certifications",
+      "Contact",
+      "Teams"
+    ]
+  },
+  "projects": [],
+  "sideProjects": [
+    {
+      "id": "Xvxp2z0GerzvXaQqmvZC",
+      "year": "2024",
+      "heading": "Hacker News Clone",
+      "url": "https://news.saklani.dev/",
+      "collaborators": [],
+      "description": "A simple Hacker News clone built using Nextjs, Shadcn-UI, tRPC, NextAuth, Prisma, Postgresql, Supabase, bootstrapped using create-t3-app and hosted on Vercel.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 2048,
+          "height": 1316,
+          "url": "/content/media/Hacker-News-Clone.png"
+        }
+      ],
+      "type": "sideProject",
+      "title": "Hacker News Clone",
+      "company": ""
+    }
+  ],
+  "exhibitions": [],
+  "talks": [],
+  "writing": [],
+  "awards": [],
+  "features": [],
+  "workExperience": [
+    {
+      "id": "m9CeMYPYgs5QVNMyF6cS",
+      "year": "2023 — Now",
+      "heading": "Freelance Web Developer at Upwork",
+      "url": "https://www.upwork.com/freelancers/~01d93610f3e138114c",
+      "collaborators": [],
+      "description": "Delivering high-quality, robust production code across diverse projects for clients of all types.",
+      "attachments": [],
+      "type": "workExperience",
+      "title": "Freelance Web Developer",
+      "company": "Upwork",
+      "location": "Remote"
+    },
+    {
+      "id": "bBgvezyF6R7vqfZlkPES",
+      "year": "2023 — 2024",
+      "heading": "Web Developer at Satlantis",
+      "url": "https://www.satlantis.io/",
+      "collaborators": [],
+      "description": "Satlantis is a Nostr-based social app and travel directory for Creators and Nomads.\n\nI developed the entire Satlantis.io website from the ground up, creating and adding key pages such as Places, Scores, Events, Stats, and Gallery. I also integrated Mapbox for interactive maps. As the sole developer, I maintained code consistency and successfully scaled the application to serve over 300k users. The tech stack included Svelte and Tailwind CSS on the front end, with Go powering the backend.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1442,
+          "height": 849,
+          "url": "/content/media/Web-Developer-at-Satlantis-1.jpg"
+        },
+        {
+          "type": "image",
+          "width": 1446,
+          "height": 960,
+          "url": "/content/media/Web-Developer-at-Satlantis-2.jpg"
+        }
+      ],
+      "type": "workExperience",
+      "title": "Web Developer",
+      "company": "Satlantis",
+      "location": "Remote"
+    },
+    {
+      "id": "GFvHMK1uDu5dgnGtVjnO",
+      "year": "2022 — 2023",
+      "heading": "Web developer intern at Codedamn",
+      "url": "https://codedamn.com",
+      "collaborators": [],
+      "description": "Codedamn is an interactive platform for learning programming.\n\nAs an intern, I contributed to building the instructor chat feature and added several enhancements, including banners and the instructor front. I also took on extensive debugging tasks, resolving numerous bugs to improve the platform’s overall performance and user experience.\\\nI was working with Graphql, Nextjs, Mongodb, & Serverless functions.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1118,
+          "height": 792,
+          "url": "/content/media/Web-developer-intern-at-Codedamn-1.jpg"
+        },
+        {
+          "type": "image",
+          "width": 1452,
+          "height": 742,
+          "url": "/content/media/Web-developer-intern-at-Codedamn-2.jpg"
+        }
+      ],
+      "type": "workExperience",
+      "title": "Web developer intern",
+      "company": "Codedamn",
+      "location": "India"
+    },
+    {
+      "id": "vbHSxCodrCWHHH43XuQ9",
+      "year": "2022 — 2022",
+      "heading": "Web developer | Designer at Monogram",
+      "url": "https://monogram.io/",
+      "collaborators": [
+        {
+          "displayName": "TJ Kohli",
+          "profilePhoto": "/content/collaborators/tjk.jpg",
+          "profileURL": "https://read.cv/tjk"
+        },
+        {
+          "displayName": "Claudio Fofiu",
+          "profilePhoto": "/content/collaborators/fofiu.jpg",
+          "profileURL": "https://read.cv/fofiu"
+        }
+      ],
+      "description": "Worked on and Created Jamstack web apps with Nextjs / Sveltekit, Prismic, and Tailwind.",
+      "attachments": [],
+      "type": "workExperience",
+      "title": "Web developer | Designer",
+      "company": "Monogram",
+      "location": "Remote"
+    },
+    {
+      "id": "Nkpi1ALsaissglbVWAQj",
+      "year": "2022 — 2022",
+      "heading": "Web Developer at Polymail",
+      "url": "https://polymail.io/",
+      "collaborators": [],
+      "description": "Created & Added new features and components to the Polymail app like popups and an options menu. I worked on a large existing codebase of Nextjs, including Redux, CSS Modules, and Stripe.\nImplemented Amplitude analytics in a large React codebase.",
+      "attachments": [],
+      "type": "workExperience",
+      "title": "Web Developer",
+      "company": "Polymail",
+      "location": "Freelancing | Remote"
+    },
+    {
+      "id": "iQheZmvhQ1krVAzpNayX",
+      "year": "2021 — 2022",
+      "heading": "Web Developer at IDS Company",
+      "url": "https://ids.company/",
+      "collaborators": [],
+      "description": "Worked on many internal projects related to Web3, and Jamstack, and creating web apps with JS/TS, Sveltekit, Tailwind, Figma, Web3js, and Firebase.\nDebugged large web apps, created tasks for other developers, and provided technical support.",
+      "attachments": [],
+      "type": "workExperience",
+      "title": "Web Developer",
+      "company": "IDS Company",
+      "location": "Remote | Georgia"
+    }
+  ],
+  "volunteering": [],
+  "education": [
+    {
+      "id": "HjyBIj6z1ddozNCp0huH",
+      "year": "2023 — Now",
+      "heading": "Bachelor in CS at Graphic era university",
+      "url": null,
+      "collaborators": [],
+      "description": null,
+      "attachments": [],
+      "type": "education",
+      "degree": "Bachelor in CS",
+      "school": "Graphic era university",
+      "location": "Dehradun"
+    },
+    {
+      "id": "Jawis6gePoXi8MsB10KS",
+      "year": "2020 — 2023",
+      "heading": "Diploma in CS at Govt. Polytechnic Dehradun",
+      "url": null,
+      "collaborators": [],
+      "description": null,
+      "attachments": [],
+      "type": "education",
+      "degree": "Diploma in CS",
+      "school": "Govt. Polytechnic Dehradun",
+      "location": "Dehradun India"
+    }
+  ],
+  "certifications": [],
+  "contact": [
+    {
+      "id": "DbQUqw8WFSKsJr7bOGkY",
+      "platform": "Website",
+      "handle": "saklani.dev",
+      "url": "https://saklani.dev/"
+    },
+    {
+      "id": "ePZNA2XZJyNXI90O0O0h",
+      "platform": "LinkedIn",
+      "handle": "devangsaklani",
+      "url": "https://linkedin.com/in/devangsaklani"
+    },
+    {
+      "id": "PsKQrX597JDgXNy69DLd",
+      "platform": "Twitter",
+      "handle": "devangsaklani",
+      "url": "https://twitter.com/devangsaklani"
+    },
+    {
+      "id": "Fwel4jtDOQ08M0AuOvBv",
+      "platform": "GitHub",
+      "handle": "Devang47",
+      "url": "https://github.com/Devang47"
+    },
+    {
+      "id": "GX6Wy4sxHQFMgLsubjmS",
+      "platform": "Email",
+      "handle": "devangsaklani@gmail.com",
+      "url": "mailto:devangsaklani@gmail.com"
+    }
+  ],
+  "allCollections": [
+    {
+      "name": "Work Experience",
+      "items": [
+        {
+          "id": "m9CeMYPYgs5QVNMyF6cS",
+          "year": "2023 — Now",
+          "heading": "Freelance Web Developer at Upwork",
+          "url": "https://www.upwork.com/freelancers/~01d93610f3e138114c",
+          "collaborators": [],
+          "description": "Delivering high-quality, robust production code across diverse projects for clients of all types.",
+          "attachments": [],
+          "type": "workExperience",
+          "title": "Freelance Web Developer",
+          "company": "Upwork",
+          "location": "Remote"
+        },
+        {
+          "id": "bBgvezyF6R7vqfZlkPES",
+          "year": "2023 — 2024",
+          "heading": "Web Developer at Satlantis",
+          "url": "https://www.satlantis.io/",
+          "collaborators": [],
+          "description": "Satlantis is a Nostr-based social app and travel directory for Creators and Nomads.\n\nI developed the entire Satlantis.io website from the ground up, creating and adding key pages such as Places, Scores, Events, Stats, and Gallery. I also integrated Mapbox for interactive maps. As the sole developer, I maintained code consistency and successfully scaled the application to serve over 300k users. The tech stack included Svelte and Tailwind CSS on the front end, with Go powering the backend.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1442,
+              "height": 849,
+              "url": "/content/media/Web-Developer-at-Satlantis-1.jpg"
+            },
+            {
+              "type": "image",
+              "width": 1446,
+              "height": 960,
+              "url": "/content/media/Web-Developer-at-Satlantis-2.jpg"
+            }
+          ],
+          "type": "workExperience",
+          "title": "Web Developer",
+          "company": "Satlantis",
+          "location": "Remote"
+        },
+        {
+          "id": "GFvHMK1uDu5dgnGtVjnO",
+          "year": "2022 — 2023",
+          "heading": "Web developer intern at Codedamn",
+          "url": "https://codedamn.com",
+          "collaborators": [],
+          "description": "Codedamn is an interactive platform for learning programming.\n\nAs an intern, I contributed to building the instructor chat feature and added several enhancements, including banners and the instructor front. I also took on extensive debugging tasks, resolving numerous bugs to improve the platform’s overall performance and user experience.\\\nI was working with Graphql, Nextjs, Mongodb, & Serverless functions.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1118,
+              "height": 792,
+              "url": "/content/media/Web-developer-intern-at-Codedamn-1.jpg"
+            },
+            {
+              "type": "image",
+              "width": 1452,
+              "height": 742,
+              "url": "/content/media/Web-developer-intern-at-Codedamn-2.jpg"
+            }
+          ],
+          "type": "workExperience",
+          "title": "Web developer intern",
+          "company": "Codedamn",
+          "location": "India"
+        },
+        {
+          "id": "vbHSxCodrCWHHH43XuQ9",
+          "year": "2022 — 2022",
+          "heading": "Web developer | Designer at Monogram",
+          "url": "https://monogram.io/",
+          "collaborators": [
+            {
+              "displayName": "TJ Kohli",
+              "profilePhoto": "/content/collaborators/tjk.jpg",
+              "profileURL": "https://read.cv/tjk"
+            },
+            {
+              "displayName": "Claudio Fofiu",
+              "profilePhoto": "/content/collaborators/fofiu.jpg",
+              "profileURL": "https://read.cv/fofiu"
+            }
+          ],
+          "description": "Worked on and Created Jamstack web apps with Nextjs / Sveltekit, Prismic, and Tailwind.",
+          "attachments": [],
+          "type": "workExperience",
+          "title": "Web developer | Designer",
+          "company": "Monogram",
+          "location": "Remote"
+        },
+        {
+          "id": "Nkpi1ALsaissglbVWAQj",
+          "year": "2022 — 2022",
+          "heading": "Web Developer at Polymail",
+          "url": "https://polymail.io/",
+          "collaborators": [],
+          "description": "Created & Added new features and components to the Polymail app like popups and an options menu. I worked on a large existing codebase of Nextjs, including Redux, CSS Modules, and Stripe.\nImplemented Amplitude analytics in a large React codebase.",
+          "attachments": [],
+          "type": "workExperience",
+          "title": "Web Developer",
+          "company": "Polymail",
+          "location": "Freelancing | Remote"
+        },
+        {
+          "id": "iQheZmvhQ1krVAzpNayX",
+          "year": "2021 — 2022",
+          "heading": "Web Developer at IDS Company",
+          "url": "https://ids.company/",
+          "collaborators": [],
+          "description": "Worked on many internal projects related to Web3, and Jamstack, and creating web apps with JS/TS, Sveltekit, Tailwind, Figma, Web3js, and Firebase.\nDebugged large web apps, created tasks for other developers, and provided technical support.",
+          "attachments": [],
+          "type": "workExperience",
+          "title": "Web Developer",
+          "company": "IDS Company",
+          "location": "Remote | Georgia"
+        }
+      ]
+    },
+    {
+      "name": "Side Projects",
+      "items": [
+        {
+          "id": "Xvxp2z0GerzvXaQqmvZC",
+          "year": "2024",
+          "heading": "Hacker News Clone",
+          "url": "https://news.saklani.dev/",
+          "collaborators": [],
+          "description": "A simple Hacker News clone built using Nextjs, Shadcn-UI, tRPC, NextAuth, Prisma, Postgresql, Supabase, bootstrapped using create-t3-app and hosted on Vercel.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 2048,
+              "height": 1316,
+              "url": "/content/media/Hacker-News-Clone.png"
+            }
+          ],
+          "type": "sideProject",
+          "title": "Hacker News Clone",
+          "company": ""
+        }
+      ]
+    },
+    {
+      "name": "Education",
+      "items": [
+        {
+          "id": "HjyBIj6z1ddozNCp0huH",
+          "year": "2023 — Now",
+          "heading": "Bachelor in CS at Graphic era university",
+          "url": null,
+          "collaborators": [],
+          "description": null,
+          "attachments": [],
+          "type": "education",
+          "degree": "Bachelor in CS",
+          "school": "Graphic era university",
+          "location": "Dehradun"
+        },
+        {
+          "id": "Jawis6gePoXi8MsB10KS",
+          "year": "2020 — 2023",
+          "heading": "Diploma in CS at Govt. Polytechnic Dehradun",
+          "url": null,
+          "collaborators": [],
+          "description": null,
+          "attachments": [],
+          "type": "education",
+          "degree": "Diploma in CS",
+          "school": "Govt. Polytechnic Dehradun",
+          "location": "Dehradun India"
+        }
+      ]
+    },
+    {
+      "name": "Contact",
+      "items": [
+        {
+          "id": "DbQUqw8WFSKsJr7bOGkY",
+          "platform": "Website",
+          "handle": "saklani.dev",
+          "url": "https://saklani.dev/"
+        },
+        {
+          "id": "ePZNA2XZJyNXI90O0O0h",
+          "platform": "LinkedIn",
+          "handle": "devangsaklani",
+          "url": "https://linkedin.com/in/devangsaklani"
+        },
+        {
+          "id": "PsKQrX597JDgXNy69DLd",
+          "platform": "Twitter",
+          "handle": "devangsaklani",
+          "url": "https://twitter.com/devangsaklani"
+        },
+        {
+          "id": "Fwel4jtDOQ08M0AuOvBv",
+          "platform": "GitHub",
+          "handle": "Devang47",
+          "url": "https://github.com/Devang47"
+        },
+        {
+          "id": "GX6Wy4sxHQFMgLsubjmS",
+          "platform": "Email",
+          "handle": "devangsaklani@gmail.com",
+          "url": "mailto:devangsaklani@gmail.com"
+        }
+      ]
+    }
+  ]
+}
